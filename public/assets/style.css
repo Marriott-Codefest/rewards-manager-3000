@@ -1,0 +1,46 @@
+/* ==========================================================================
+   RewardsManager 3000(tm) -- Style Sheet (CSS Level 1, 1996-ish)
+   Keep it boring.  Most styling is still done via <font> and bgcolor tags
+   to ensure compatibility with Netscape Navigator 3.0 and Internet Explorer
+   3.0.  This file just adds a few quality-of-life rules.
+   ========================================================================== */
+
+body {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size:   13px;
+    color:       #000000;
+    margin:      8px;
+}
+
+a         { color: #0000EE; text-decoration: underline; }
+a:visited { color: #551A8B; }
+a:hover   { color: #FF0000; }
+
+table { border-collapse: collapse; }
+th    { background-color: #CCCCFF; font-weight: bold; }
+
+input[type=text], input[type=password], textarea, select {
+    font-family: "Courier New", Courier, monospace;
+    font-size:   12px;
+    border:      2px inset #C0C0C0;
+    background:  #FFFFFF;
+    padding:     1px 3px;
+}
+
+input[type=submit], input[type=reset], input[type=button] {
+    font-family:  Verdana, Arial, sans-serif;
+    font-size:    12px;
+    font-weight:  bold;
+    background:   #E0E0E0;
+    color:        #000000;
+    border:       2px outset #C0C0C0;
+    padding:      2px 8px;
+    cursor:       pointer;
+}
+
+input[type=submit]:active, input[type=reset]:active, input[type=button]:active {
+    border-style: inset;
+}
+
+hr        { color: #808080; background-color: #808080; height: 1px; border: 0; }
+code, pre { font-family: "Courier New", Courier, monospace; }

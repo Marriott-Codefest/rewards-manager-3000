@@ -1,0 +1,61 @@
+============================================================================
+  RewardsManager(tm) -- VERSION HISTORY
+  (c) 1994-1998 Acme Hospitality Systems, Inc.
+============================================================================
+
+Last updated: October 14, 1998
+
+
+-----------------------------------------------------------------------------
+  v3.0.1   "RewardsManager 3000"     1998-10-14
+-----------------------------------------------------------------------------
+  * Maintenance release.
+  * Fixed: Folio totals over $9,999.99 occasionally truncated on the
+    Stay History report.
+  * Fixed: Tier color for PLATINUM members now renders correctly in
+    Netscape Navigator 3.04 Gold.
+  * Added: Y2K self-check on application launch (see config.php).
+
+
+-----------------------------------------------------------------------------
+  v3.0.0   "RewardsManager 3000"     1998-08-01
+-----------------------------------------------------------------------------
+  * Major rewrite!  Migrated from Perl/CGI to the new PHP/FI scripting
+    language for improved maintainability and shared-hosting compatibility.
+  * NEW: Frame-based user interface.  Navigation now stays put while
+    you work in the main pane.
+  * NEW: Sales Pipeline module with stage-by-stage tracking.
+  * NEW: SQLite back-end (replaces the dBase III flat files used in v2).
+  * NEW: Loyalty tier system (Blue / Silver / Gold / Platinum Elite).
+  * NEW: Reports module with simple ASCII bar charts.
+
+
+-----------------------------------------------------------------------------
+  v2.5     "RewardsManager 95"       1996-04-22
+-----------------------------------------------------------------------------
+  * Added Activity Log (calls, faxes, postcards, meetings).
+  * Added support for printing to HP LaserJet 4 and Epson FX-80 dot-matrix.
+  * Y2K planning kicked off in earnest.  Switched all internal date storage
+    to ISO 8601 (YYYY-MM-DD).
+
+
+-----------------------------------------------------------------------------
+  v2.0     "RewardsManager 95"       1995-08-10
+-----------------------------------------------------------------------------
+  * Ported from Borland Turbo Pascal 6.0 to Visual Basic 4.0 (32-bit).
+  * Added guest fax number field (replaces the "telex" field from v1).
+  * Added per-property branding in the title bar.
+
+
+-----------------------------------------------------------------------------
+  v1.0     "Acme Rewards Tracker"    1994-02-14
+-----------------------------------------------------------------------------
+  * Initial release.
+  * MS-DOS 5.0+ application written in Turbo Pascal 6.0.
+  * Flat-file storage (rewards.dat) up to 65,535 guest records.
+  * Print to LPT1 with form-feeds.
+
+============================================================================
+  Thank you for choosing the RewardsManager(tm) family of products!
+  -- The Acme Hospitality Systems Engineering Team
+============================================================================

@@ -1,0 +1,12 @@
+# SQLite database (created on first run)
+data/
+*.sqlite
+*.sqlite-journal
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
